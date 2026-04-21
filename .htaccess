@@ -1,0 +1,14 @@
+RewriteEngine On
+
+# Ensure front-controller routing works for URLs like:
+#   /ai_quiz_builder/generate-quiz
+#   /ai_quiz_builder/submit-quiz
+# when no physical file matches that path.
+#
+# If you move the project to a different directory, update RewriteBase accordingly.
+RewriteBase /ai_quiz_builder
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
+

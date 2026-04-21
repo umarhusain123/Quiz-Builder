@@ -1,0 +1,39 @@
+# --- Secrets / local config ---
+.env
+.env.*
+!.env.example
+
+# --- Logs / runtime output ---
+logs/
+*.log
+
+# --- Local databases / dumps ---
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*.dump
+
+# --- PHP / Composer (if added later) ---
+vendor/
+composer.phar
+.phpunit.result.cache
+.php_cs.cache
+.php-cs-fixer.cache
+
+# --- Build / coverage ---
+coverage/
+*.cache
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.idea/
+.vscode/
+*.code-workspace
+
+# --- Cursor / local tooling ---
+.cursor/
+
